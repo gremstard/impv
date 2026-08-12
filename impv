@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Thin wrapper so `impv` runs through its venv instead of needing `source .venv/bin/activate`.
+exec "$(dirname "$0")/.venv/bin/python3" "$(dirname "$0")/impv.py" "$@"
